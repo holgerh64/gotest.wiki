@@ -8,4 +8,7 @@ Dazu wird das Benutzerverhalten simuliert. Wenn der Algorithmus 'richtig' ersche
  
 * Implementierung des User-Verhaltens:
 
-* User-Schnittstelle im in Go integrierten Web-Server.
+* User-Schnittstelle im in Go integrierten Web-Server:
+
+* Durchführung einer Abfrage nach Erstellung einer Vokabelliste:
+
